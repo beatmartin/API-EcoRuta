@@ -1,0 +1,62 @@
+export type Comuna = 'Temuco' | 'Pucón' | 'Villarrica';
+export type Dificultad = 'Fácil' | 'Media' | 'Difícil';
+export type TipoActividad =
+    | 'Senderismo'
+    | 'Trekking'
+    | 'Cultura y Patrimonio'
+    | 'Termas'
+    | 'Deportes acuáticos'
+    | string;
+
+export type EstadoPublicacion = 'Publicado' | 'Pendiente' | 'Rechazado';
+
+export interface Ubicacion {
+    nombre: string;
+    latitud: number;
+    longitud: number;
+}
+
+export interface Ruta {
+    id: number;
+    nombre: string;
+    comuna: Comuna | string;
+    imagen: string;
+    altImagen?: string;
+    descripcionBreve: string;
+    descripcionCompleta: string;
+    descripcion?: string;
+    dificultad: Dificultad;
+    tipoActividad: TipoActividad;
+    distanciaKm: number;
+    horasSenderismo: number;
+    fechaInicio: string;
+    horaInicio: string;
+    horario?: string; // Atención habitual en texto
+    dias?: number[]; // Días con salida: 0 = domingo ... 6 = sábado
+    horarios?: string[]; // Horas de salida "HH:MM"; vacío = acceso libre
+    duracion?: string;
+    destacado?: string;
+    comoLlegar?: string;
+    ubicacionAproximada?: boolean;
+    ubicacionInicio: Ubicacion;
+    ubicacionFin: Ubicacion;
+    atractivos: string[];
+    estado: EstadoPublicacion;
+    puntajeSustentable: number;
+    urlDetalle?: string;
+}
+
+export interface Inscripcion {
+    id?: number;
+    rutaId: number;
+    nombreRuta?: string;
+    fechaSalida: string;
+    horaSalida?: string;
+    nombreCompleto: string;
+    correo: string;
+    telefono?: string;
+    cantidadPersonas: number;
+    nivelExperiencia?: 'Principiante' | 'Intermedio' | 'Avanzado';
+    aceptaCondiciones: boolean;
+    fechaRegistro?: string;
+}
