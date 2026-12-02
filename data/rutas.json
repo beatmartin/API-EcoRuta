@@ -15,14 +15,14 @@
     "fechaInicio": "2026-11-15",
     "horaInicio": "09:30",
     "ubicacionInicio": {
-      "nombre": "Acceso Principal Cerro Ñielol (calle Prat)",
-      "latitud": -38.7297,
-      "longitud": -72.5898
+      "nombre": "Portería y Acceso Principal Cerro Ñielol (final calle Arturo Prat)",
+      "latitud": -38.7294,
+      "longitud": -72.5902
     },
     "ubicacionFin": {
       "nombre": "Mirador Principal Cerro Ñielol",
-      "latitud": -38.7245,
-      "longitud": -72.5881
+      "latitud": -38.7232,
+      "longitud": -72.5876
     },
     "atractivos": [
       "Pataguas monumentales",
@@ -65,14 +65,14 @@
     "fechaInicio": "2026-11-20",
     "horaInicio": "08:30",
     "ubicacionInicio": {
-      "nombre": "Acceso CONAF Lago Tinquilco",
-      "latitud": -39.1558,
-      "longitud": -71.7242
+      "nombre": "Guardería CONAF e inicio Sendero Los Lagos (Lago Tinquilco)",
+      "latitud": -39.1645,
+      "longitud": -71.7248
     },
     "ubicacionFin": {
-      "nombre": "Lago Chico y Laguna Verde",
-      "latitud": -39.1385,
-      "longitud": -71.7103
+      "nombre": "Mirador Laguna Verde (sector Lago Chico y Lago Toro)",
+      "latitud": -39.1462,
+      "longitud": -71.7115
     },
     "atractivos": [
       "Laguna Verde",
@@ -115,14 +115,14 @@
     "horaInicio": "09:00",
     "horario": "Miércoles a Domingo - 09:00 AM",
     "ubicacionInicio": {
-      "nombre": "Cráter Navidad",
-      "latitud": -38.370027,
-      "longitud": -71.552389
+      "nombre": "Estacionamiento y Portería CONAF, inicio Sendero Cráter Navidad",
+      "latitud": -38.4278,
+      "longitud": -71.5642
     },
     "ubicacionFin": {
-      "nombre": "Cráter Navidad",
-      "latitud": -38.370027,
-      "longitud": -71.552389
+      "nombre": "Mirador Borde Superior del Cráter Navidad",
+      "latitud": -38.4195,
+      "longitud": -71.5568
     },
     "atractivos": [
       "Cráter Navidad",
@@ -143,8 +143,7 @@
     "horarios": [
       "09:00"
     ],
-    "comoLlegar": "Comuna de Curacautín / Ruta internacional",
-    "ubicacionAproximada": true
+    "comoLlegar": "Comuna de Curacautín / Ruta internacional"
   },
   {
     "id": 2,
@@ -162,14 +161,14 @@
     "fechaInicio": "2026-11-16",
     "horaInicio": "10:00",
     "ubicacionInicio": {
-      "nombre": "Entrada Parque Isla Cautín",
-      "latitud": -38.7456,
-      "longitud": -72.5932
+      "nombre": "Acceso Principal Parque Isla Cautín (Av. Los Poetas con Arturo Prat)",
+      "latitud": -38.7468,
+      "longitud": -72.5912
     },
     "ubicacionFin": {
-      "nombre": "Ribera del Río Cautín",
-      "latitud": -38.7478,
-      "longitud": -72.5915
+      "nombre": "Mirador Ribera del Río Cautín / Sector Memorial y Humedal Oeste",
+      "latitud": -38.7506,
+      "longitud": -72.5985
     },
     "atractivos": [
       "Plaza de los Plátanos",
@@ -218,20 +217,20 @@
     "descripcion": "Conoce la historia y la cultura de Temuco en este emblemático monumento.",
     "dificultad": "Fácil",
     "tipoActividad": "Cultura y Patrimonio",
-    "distanciaKm": 0,
+    "distanciaKm": 1.4,
     "horasSenderismo": 1,
     "fechaInicio": "",
     "horaInicio": "09:00",
     "horario": "Martes a Domingo - 09:00 AM",
     "ubicacionInicio": {
-      "nombre": "Cumbre Cerro Ñielol, Temuco",
-      "latitud": -38.7245,
-      "longitud": -72.5881
+      "nombre": "Centro de Información Ambiental / Estacionamiento Sector Cumbre",
+      "latitud": -38.7248,
+      "longitud": -72.5892
     },
     "ubicacionFin": {
-      "nombre": "Cumbre Cerro Ñielol, Temuco",
-      "latitud": -38.7245,
-      "longitud": -72.5881
+      "nombre": "Mirador Antupirén / Sector La Patagua",
+      "latitud": -38.7224,
+      "longitud": -72.5855
     },
     "atractivos": [
       "Esculturas Chemamüll",
@@ -253,8 +252,7 @@
     "horarios": [
       "09:00"
     ],
-    "comoLlegar": "Cumbre Cerro Ñielol, Temuco",
-    "ubicacionAproximada": true
+    "comoLlegar": "Cumbre Cerro Ñielol, Temuco"
   },
   {
     "id": 4,
