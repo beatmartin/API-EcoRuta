@@ -1,6 +1,6 @@
 import { Router, Request, Response } from 'express';
 import { leerRutas, guardarRutas } from '../storage.js';
-import type { Ruta } from '../types.js';
+import type { Ruta, Ubicacion } from '../types.js';
 
 const router = Router();
 
@@ -10,6 +10,22 @@ function normalizar(texto: string): string {
         .replace(/[\u0300-\u036f]/g, '')
         .toLowerCase()
         .trim();
+}
+
+/** Coordenadas reales de Chile/Araucanía: números finitos, dentro de rango y distintos de 0,0. */
+function coordenadasValidas(u: any): boolean {
+    return Boolean(u) && typeof u === 'object'
+        && Number.isFinite(u.latitud) && Number.isFinite(u.longitud)
+        && Math.abs(u.latitud) <= 90 && Math.abs(u.longitud) <= 180
+        && !(u.latitud === 0 && u.longitud === 0);
+}
+
+function aUbicacion(u: any, nombrePorDefecto: string): Ubicacion {
+    return {
+        nombre: typeof u.nombre === 'string' && u.nombre.trim() ? u.nombre.trim() : nombrePorDefecto,
+        latitud: u.latitud,
+        longitud: u.longitud
+    };
 }
 
 /**
@@ -88,6 +104,17 @@ router.post('/', (req: Request, res: Response) => {
             return;
         }
 
+        if (!coordenadasValidas(body.ubicacionInicio)) {
+            res.status(400).json({ error: 'ubicacionInicio debe incluir latitud y longitud válidas (no 0,0)' });
+            return;
+        }
+        if (body.ubicacionFin !== undefined && !coordenadasValidas(body.ubicacionFin)) {
+            res.status(400).json({ error: 'ubicacionFin debe incluir latitud y longitud válidas (no 0,0)' });
+            return;
+        }
+        const inicio = aUbicacion(body.ubicacionInicio, String(body.nombre).trim());
+        const fin = body.ubicacionFin !== undefined ? aUbicacion(body.ubicacionFin, inicio.nombre) : inicio;
+
         const todas = leerRutas();
         const nuevoId = todas.reduce((max, r) => Math.max(max, r.id), 0) + 1;
 
@@ -106,8 +133,8 @@ router.post('/', (req: Request, res: Response) => {
             horasSenderismo: Number(body.horasSenderismo) || 1,
             fechaInicio: body.fechaInicio || new Date().toISOString().split('T')[0],
             horaInicio: body.horaInicio || '09:00',
-            ubicacionInicio: body.ubicacionInicio || { nombre: body.comuna, latitud: 0, longitud: 0 },
-            ubicacionFin: body.ubicacionFin || body.ubicacionInicio || { nombre: body.comuna, latitud: 0, longitud: 0 },
+            ubicacionInicio: inicio,
+            ubicacionFin: fin,
             atractivos: Array.isArray(body.atractivos) ? body.atractivos : [],
             estado: 'Pendiente', // HU-24: queda pendiente para validación RN-02
             puntajeSustentable: Number(body.puntajeSustentable) || 0
