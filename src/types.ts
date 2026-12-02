@@ -40,6 +40,8 @@ export interface Ruta {
     ubicacionAproximada?: boolean;
     ubicacionInicio: Ubicacion;
     ubicacionFin: Ubicacion;
+    /** Recorrido real del sendero como lista de [latitud, longitud] (por ejemplo, desde un GPX). */
+    trazado?: [number, number][];
     atractivos: string[];
     estado: EstadoPublicacion;
     puntajeSustentable: number;
