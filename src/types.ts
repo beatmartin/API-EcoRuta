@@ -43,7 +43,7 @@ export interface Ruta {
     /** Recorrido real del sendero como lista de [latitud, longitud] (por ejemplo, desde un GPX). */
     trazado?: [number, number][];
     /** 'oficial' = GPX/recorrido del sendero; 'calculado' = camino sugerido por OSRM entre inicio y fin. */
-    trazadoOrigen?: 'oficial' | 'calculado';
+    trazadoOrigen?: 'oficial' | 'calculado' | 'aproximado';
     atractivos: string[];
     estado: EstadoPublicacion;
     puntajeSustentable: number;
