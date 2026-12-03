@@ -45,16 +45,16 @@ export interface Ruta {
     trazado?: [number, number][];
     /** 'oficial' = GPX/recorrido del sendero; 'calculado' = camino sugerido por OSRM entre inicio y fin. */
     trazadoOrigen?: 'oficial' | 'calculado' | 'aproximado';
-    /** Enlace a la ruta de referencia de la que se tomó el trazado (por ejemplo, Wikiloc). */
-    fuenteTrazado?: string;
     /** Avisos de seguridad que la persona debe leer antes de ir (alerta volcánica, guía obligatorio, etc.). */
     advertencias?: string[];
     /** Checklist de lo que hay que llevar. */
     equipamiento?: string[];
     /** true si la ruta exige equipo técnico (crampones, kayak, bicicleta, equipo de rafting...). */
     equipoEspecial?: boolean;
-    /** Autoría de la foto, cuando no es propia. */
+    /** Autoría y licencia de la foto, cuando no es propia (por ejemplo, "Foto: Autor (CC BY-SA 4.0), Wikimedia Commons"). */
     creditoImagen?: string;
+    /** Página de la foto en su fuente, donde está el detalle de la licencia. */
+    fuenteImagen?: string;
     atractivos: string[];
     estado: EstadoPublicacion;
     puntajeSustentable: number;
