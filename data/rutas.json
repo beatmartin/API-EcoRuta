@@ -13,7 +13,7 @@
     "distanciaKm": 3.5,
     "horasSenderismo": 1.5,
     "fechaInicio": "2026-11-15",
-    "horaInicio": "09:30",
+    "horaInicio": "08:30",
     "ubicacionInicio": {
       "nombre": "Portería y Acceso Principal Cerro Ñielol (final calle Arturo Prat)",
       "latitud": -38.72942,
@@ -34,7 +34,7 @@
     "urlDetalle": "paginas extra/ruta-temuco.html",
     "destacado": "Monumento Natural ubicado a pasos del centro de Temuco. Cuenta con senderos rodeados de selva valdiviana e impresionantes miradores hacia la ciudad.",
     "duracion": "2 horas",
-    "horario": "Lunes a Domingo - 08:30 AM",
+    "horario": "Lunes a Domingo - 08:30 AM, 11:00 AM y 01:30 PM",
     "dias": [
       0,
       1,
@@ -45,7 +45,9 @@
       6
     ],
     "horarios": [
-      "08:30"
+      "08:30",
+      "11:00",
+      "13:30"
     ],
     "comoLlegar": "Av. Arturo Prat final, Temuco",
     "trazado": [
@@ -347,7 +349,7 @@
     "horasSenderismo": 4,
     "fechaInicio": "",
     "horaInicio": "09:00",
-    "horario": "Miércoles a Domingo - 09:00 AM",
+    "horario": "Miércoles a Domingo - 09:00 AM y 02:00 PM",
     "ubicacionInicio": {
       "nombre": "Inicio sendero Cráter Navidad (camino a Lonquimay)",
       "latitud": -38.38129,
@@ -375,7 +377,8 @@
       0
     ],
     "horarios": [
-      "09:00"
+      "09:00",
+      "14:00"
     ],
     "comoLlegar": "Comuna de Curacautín / Ruta internacional",
     "trazado": [
@@ -527,7 +530,7 @@
     "horasSenderismo": 1,
     "fechaInicio": "",
     "horaInicio": "09:00",
-    "horario": "Martes a Domingo - 09:00 AM",
+    "horario": "Martes a Domingo - 09:00 AM, 11:30 AM y 02:00 PM",
     "ubicacionInicio": {
       "nombre": "Sendero de los Chemamüll (sector alto)",
       "latitud": -38.72624,
@@ -556,7 +559,9 @@
       0
     ],
     "horarios": [
-      "09:00"
+      "09:00",
+      "11:30",
+      "14:00"
     ],
     "comoLlegar": "Cumbre Cerro Ñielol, Temuco",
     "trazado": [
@@ -604,7 +609,7 @@
     "distanciaKm": 1.5,
     "horasSenderismo": 0.8,
     "fechaInicio": "2026-11-18",
-    "horaInicio": "11:00",
+    "horaInicio": "09:00",
     "ubicacionInicio": {
       "nombre": "Entrada Salto La China",
       "latitud": -39.41116,
@@ -625,10 +630,12 @@
     "urlDetalle": "paginas extra/ruta-pucon.html",
     "destacado": "Camina hasta esta impresionante cascada escondida de 30 metros de caída entre denso bosque nativo y rocas volcánicas.",
     "duracion": "2 horas (caminata suave)",
-    "horario": "Sábados y Domingos - 09:00 AM",
+    "horario": "Sábados y Domingos - 09:00 AM, 11:30 AM y 02:00 PM",
     "dias": [6, 0],
     "horarios": [
-      "09:00"
+      "09:00",
+      "11:30",
+      "14:00"
     ],
     "comoLlegar": "Km 30 camino a Palguín, Pucón",
     "trazado": [
@@ -683,7 +690,7 @@
     "distanciaKm": 1.0,
     "horasSenderismo": 0.5,
     "fechaInicio": "2026-11-21",
-    "horaInicio": "14:00",
+    "horaInicio": "10:00",
     "ubicacionInicio": {
       "nombre": "Complejo Termal Huife",
       "latitud": -39.22827,
@@ -703,7 +710,7 @@
     "puntajeSustentable": 10,
     "destacado": "Piscinas de aguas termales naturales a orillas del río Liucura. Perfecto para una jornada de descanso y revitalización.",
     "duracion": "4 horas (recreativo)",
-    "horario": "Todos los días - 10:00 AM",
+    "horario": "Todos los días - 10:00 AM, 12:30 PM y 03:00 PM",
     "dias": [
       0,
       1,
@@ -714,7 +721,9 @@
       6
     ],
     "horarios": [
-      "10:00"
+      "10:00",
+      "12:30",
+      "15:00"
     ],
     "comoLlegar": "Sector Huife Alto, Pucón",
     "trazado": [
@@ -755,7 +764,7 @@
     "distanciaKm": 2.0,
     "horasSenderismo": 1.0,
     "fechaInicio": "2026-11-19",
-    "horaInicio": "10:30",
+    "horaInicio": "09:30",
     "ubicacionInicio": {
       "nombre": "Acceso Ojos del Caburgua",
       "latitud": -39.24153,
@@ -775,7 +784,7 @@
     "puntajeSustentable": 10,
     "destacado": "Pozas profundas de agua color turquesa formadas por vertientes subterráneas del Lago Caburgua que afloran entre la vegetación.",
     "duracion": "1.5 horas (pasarelas accesibles)",
-    "horario": "Lunes a Domingo - 09:30 AM",
+    "horario": "Lunes a Domingo - 09:30 AM, 12:00 PM y 02:30 PM",
     "dias": [
       0,
       1,
@@ -786,7 +795,9 @@
       6
     ],
     "horarios": [
-      "09:30"
+      "09:30",
+      "12:00",
+      "14:30"
     ],
     "comoLlegar": "Sector Caburgua, Pucón",
     "trazado": [
@@ -1293,7 +1304,7 @@
     "distanciaKm": 1.2,
     "horasSenderismo": 1.0,
     "fechaInicio": "2026-11-22",
-    "horaInicio": "12:00",
+    "horaInicio": "11:00",
     "ubicacionInicio": {
       "nombre": "Recinto Feria Costumbrista Villarrica",
       "latitud": -39.28581,
@@ -1313,7 +1324,7 @@
     "puntajeSustentable": 11,
     "destacado": "Espacio cultural y gastronómico donde artesanos locales ofrecen productos típicos, textiles en telar y comida tradicional.",
     "duracion": "2 horas (gastronomía y compras)",
-    "horario": "Miércoles a Domingo - 11:00 AM",
+    "horario": "Miércoles a Domingo - 11:00 AM, 01:30 PM y 04:00 PM",
     "dias": [
       3,
       4,
@@ -1322,7 +1333,9 @@
       0
     ],
     "horarios": [
-      "11:00"
+      "11:00",
+      "13:30",
+      "16:00"
     ],
     "comoLlegar": "Sector Muelle Histórico, Villarrica",
     "trazado": [
@@ -1359,7 +1372,7 @@
     "horasSenderismo": 4,
     "fechaInicio": "",
     "horaInicio": "10:00",
-    "horario": "Todos los días - 10:00 AM",
+    "horario": "Todos los días - 10:00 AM y 03:00 PM",
     "ubicacionInicio": {
       "nombre": "Recepción Termas Geométricas",
       "latitud": -39.50198,
@@ -1389,7 +1402,8 @@
       6
     ],
     "horarios": [
-      "10:00"
+      "10:00",
+      "15:00"
     ],
     "comoLlegar": "Camino Coñaripe–Termas Geométricas, Panguipulli (Región de Los Ríos), cerca de Villarrica",
     "trazado": [
@@ -1543,7 +1557,7 @@
     "puntajeSustentable": 11,
     "destacado": "Un paseo de medio día por el Parque Nacional Villarrica para ver de cerca los cráteres parásitos y los ríos de lava antiguos.",
     "duracion": "3 a 4 horas",
-    "horario": "Todos los días - 09:00 AM",
+    "horario": "Todos los días - 09:00 AM y 01:30 PM",
     "dias": [
       0,
       1,
@@ -1554,7 +1568,8 @@
       6
     ],
     "horarios": [
-      "09:00"
+      "09:00",
+      "13:30"
     ],
     "comoLlegar": "Parque Nacional Villarrica, sector Cuevas Volcánicas, Pucón",
     "trazado": [
@@ -1895,7 +1910,7 @@
     "puntajeSustentable": 10,
     "destacado": "Pocas rutas cerca de Pucón entregan tanta vista en tan poca distancia.",
     "duracion": "3 a 4 horas (subida exigente)",
-    "horario": "Martes a Domingo - 08:30 AM",
+    "horario": "Martes a Domingo - 08:30 AM y 01:00 PM",
     "dias": [
       2,
       3,
@@ -1905,7 +1920,8 @@
       0
     ],
     "horarios": [
-      "08:30"
+      "08:30",
+      "13:00"
     ],
     "comoLlegar": "Sector Quelhue (Río Plata), Pucón",
     "trazado": [
@@ -2016,7 +2032,7 @@
     "puntajeSustentable": 10,
     "destacado": "Una cascada imponente a pocos kilómetros de Pucón, ideal para una mañana tranquila.",
     "duracion": "1.5 horas",
-    "horario": "Todos los días - 10:00 AM",
+    "horario": "Todos los días - 10:00 AM, 12:30 PM y 03:00 PM",
     "dias": [
       0,
       1,
@@ -2027,7 +2043,9 @@
       6
     ],
     "horarios": [
-      "10:00"
+      "10:00",
+      "12:30",
+      "15:00"
     ],
     "comoLlegar": "Camino a Caburgua, sector El Claro, Pucón",
     "trazado": [
@@ -2120,7 +2138,7 @@
     "puntajeSustentable": 10,
     "destacado": "Dos lagunas escondidas sobre un volcán dormido, a pasos de la playa de Caburgua.",
     "duracion": "2.5 horas",
-    "horario": "Martes a Domingo - 10:00 AM",
+    "horario": "Martes a Domingo - 10:00 AM y 01:30 PM",
     "dias": [
       2,
       3,
@@ -2130,7 +2148,8 @@
       0
     ],
     "horarios": [
-      "10:00"
+      "10:00",
+      "13:30"
     ],
     "comoLlegar": "Pueblo de Caburgua, Pucón",
     "trazado": [
@@ -2204,10 +2223,12 @@
     "puntajeSustentable": 11,
     "destacado": "Una caminata corta y tranquila para hacer con niños.",
     "duracion": "1.5 horas (familiar)",
-    "horario": "Sábados y Domingos - 10:00 AM",
+    "horario": "Sábados y Domingos - 10:00 AM, 12:30 PM y 03:00 PM",
     "dias": [6, 0],
     "horarios": [
-      "10:00"
+      "10:00",
+      "12:30",
+      "15:00"
     ],
     "comoLlegar": "Camino a Laguna de las Ranas, Caburgua, Pucón",
     "trazado": [
@@ -2309,7 +2330,7 @@
     "puntajeSustentable": 11,
     "destacado": "Silencio, bosque y lagunas: una ruta para observar aves sin apuro.",
     "duracion": "2 horas",
-    "horario": "Martes a Domingo - 09:30 AM",
+    "horario": "Martes a Domingo - 09:30 AM, 12:30 PM y 03:30 PM",
     "dias": [
       2,
       3,
@@ -2319,7 +2340,9 @@
       0
     ],
     "horarios": [
-      "09:30"
+      "09:30",
+      "12:30",
+      "15:30"
     ],
     "comoLlegar": "Sector Caburgua, Pucón",
     "trazado": [
@@ -2391,7 +2414,7 @@
     "puntajeSustentable": 11,
     "destacado": "Ver un glaciar de cerca sin necesidad de escalar: el paisaje cambia del bosque al hielo en pocas horas.",
     "duracion": "3 a 4 horas",
-    "horario": "Miércoles a Domingo - 09:00 AM",
+    "horario": "Miércoles a Domingo - 09:00 AM y 01:30 PM",
     "dias": [
       3,
       4,
@@ -2400,7 +2423,8 @@
       0
     ],
     "horarios": [
-      "09:00"
+      "09:00",
+      "13:30"
     ],
     "comoLlegar": "Parque Nacional Villarrica, sector Pichillancahue (camino Palguín–Coñaripe)",
     "trazado": [
@@ -2861,7 +2885,7 @@
     "puntajeSustentable": 11,
     "destacado": "Campo, río y montaña a pocos minutos del centro de Pucón.",
     "duracion": "1.5 horas",
-    "horario": "Todos los días - 10:00 AM",
+    "horario": "Todos los días - 10:00 AM, 12:30 PM y 03:00 PM",
     "dias": [
       0,
       1,
@@ -2872,7 +2896,9 @@
       6
     ],
     "horarios": [
-      "10:00"
+      "10:00",
+      "12:30",
+      "15:00"
     ],
     "comoLlegar": "Salida de Pucón hacia Quelhue",
     "trazado": [
@@ -2998,7 +3024,7 @@
     "puntajeSustentable": 11,
     "destacado": "Una playa más tranquila que la de Pucón, ideal para un atardecer.",
     "duracion": "2 horas",
-    "horario": "Todos los días - 11:00 AM",
+    "horario": "Todos los días - 11:00 AM, 02:00 PM y 05:00 PM",
     "dias": [
       0,
       1,
@@ -3009,7 +3035,9 @@
       6
     ],
     "horarios": [
-      "11:00"
+      "11:00",
+      "14:00",
+      "17:00"
     ],
     "comoLlegar": "Pucón, ribera norte del lago Villarrica",
     "trazado": [
@@ -3122,7 +3150,7 @@
     "puntajeSustentable": 10,
     "destacado": "Caminar sobre la historia de las erupciones del Villarrica.",
     "duracion": "2.5 horas",
-    "horario": "Miércoles a Domingo - 10:00 AM",
+    "horario": "Miércoles a Domingo - 10:00 AM y 01:30 PM",
     "dias": [
       3,
       4,
@@ -3131,7 +3159,8 @@
       0
     ],
     "horarios": [
-      "10:00"
+      "10:00",
+      "13:30"
     ],
     "comoLlegar": "Faldeo del volcán Villarrica, Pucón",
     "trazado": [
@@ -3233,7 +3262,7 @@
     "puntajeSustentable": 12,
     "destacado": "Un clásico de la Araucanía andina: araucarias, lagos turquesa y montañas nevadas en una sola caminata.",
     "duracion": "4 a 5 horas",
-    "horario": "Martes a Domingo - 08:30 AM",
+    "horario": "Martes a Domingo - 08:30 AM y 02:00 PM",
     "dias": [
       2,
       3,
@@ -3243,7 +3272,8 @@
       0
     ],
     "horarios": [
-      "08:30"
+      "08:30",
+      "14:00"
     ],
     "comoLlegar": "Parque Nacional Conguillío, Playa Linda (desde Temuco por Cherquenco o Melipeuco)",
     "trazado": [
@@ -3418,7 +3448,7 @@
     "puntajeSustentable": 12,
     "destacado": "Los colores más intensos de Conguillío en un paseo apto para toda la familia.",
     "duracion": "30 minutos",
-    "horario": "Martes a Domingo - 09:00 AM",
+    "horario": "Martes a Domingo - 09:00 AM, 11:30 AM y 02:00 PM",
     "dias": [
       2,
       3,
@@ -3428,7 +3458,9 @@
       0
     ],
     "horarios": [
-      "09:00"
+      "09:00",
+      "11:30",
+      "14:00"
     ],
     "comoLlegar": "Parque Nacional Conguillío, sector Laguna Arcoíris",
     "trazado": [
@@ -3493,7 +3525,7 @@
     "puntajeSustentable": 12,
     "destacado": "Caminar junto a araucarias que tienen más de mil años.",
     "duracion": "3 horas",
-    "horario": "Martes a Domingo - 09:00 AM",
+    "horario": "Martes a Domingo - 09:00 AM y 01:00 PM",
     "dias": [
       2,
       3,
@@ -3503,7 +3535,8 @@
       0
     ],
     "horarios": [
-      "09:00"
+      "09:00",
+      "13:00"
     ],
     "comoLlegar": "Parque Nacional Conguillío, sector laguna Captrén",
     "trazado": [
@@ -3647,7 +3680,7 @@
     "puntajeSustentable": 12,
     "destacado": "Aprender sobre el árbol sagrado del pueblo pehuenche en un paseo de menos de una hora.",
     "duracion": "45 minutos (sendero educativo)",
-    "horario": "Martes a Domingo - 10:00 AM",
+    "horario": "Martes a Domingo - 10:00 AM, 12:30 PM y 03:00 PM",
     "dias": [
       2,
       3,
@@ -3657,7 +3690,9 @@
       0
     ],
     "horarios": [
-      "10:00"
+      "10:00",
+      "12:30",
+      "15:00"
     ],
     "comoLlegar": "Parque Nacional Conguillío, sector administración",
     "trazado": [
@@ -3733,7 +3768,7 @@
     "puntajeSustentable": 12,
     "destacado": "El bosque nativo más cercano a Temuco después del Ñielol.",
     "duracion": "1 hora",
-    "horario": "Martes a Domingo - 09:30 AM",
+    "horario": "Martes a Domingo - 09:30 AM, 12:00 PM y 02:30 PM",
     "dias": [
       2,
       3,
@@ -3743,7 +3778,9 @@
       0
     ],
     "horarios": [
-      "09:30"
+      "09:30",
+      "12:00",
+      "14:30"
     ],
     "comoLlegar": "Parque Ecológico y Cultural Rucamanque, sector Trabunco, Temuco",
     "trazado": [
@@ -3801,10 +3838,12 @@
     "puntajeSustentable": 10,
     "destacado": "Ideal para preparar trekkings más largos sin salir de Temuco.",
     "duracion": "1.5 horas",
-    "horario": "Sábados y Domingos - 08:30 AM",
+    "horario": "Sábados y Domingos - 08:30 AM, 11:00 AM y 01:30 PM",
     "dias": [6, 0],
     "horarios": [
-      "08:30"
+      "08:30",
+      "11:00",
+      "13:30"
     ],
     "comoLlegar": "Temuco, salida hacia el sector María Luisa",
     "trazado": [
@@ -3887,10 +3926,11 @@
     "puntajeSustentable": 11,
     "destacado": "La historia de Temuco contada a pie, desde el centro hasta el cerro.",
     "duracion": "3 horas (recorrido cultural)",
-    "horario": "Sábados y Domingos - 10:00 AM",
+    "horario": "Sábados y Domingos - 10:00 AM y 02:00 PM",
     "dias": [6, 0],
     "horarios": [
-      "10:00"
+      "10:00",
+      "14:00"
     ],
     "comoLlegar": "Centro de Temuco",
     "trazado": [
@@ -3959,10 +3999,11 @@
     "puntajeSustentable": 10,
     "destacado": "Una cascada poco conocida en el valle del Cholchol, a menos de una hora de Temuco.",
     "duracion": "4 horas",
-    "horario": "Sábados y Domingos - 09:00 AM",
+    "horario": "Sábados y Domingos - 09:00 AM y 02:00 PM",
     "dias": [6, 0],
     "horarios": [
-      "09:00"
+      "09:00",
+      "14:00"
     ],
     "comoLlegar": "Comuna de Cholchol (a 30 km de Temuco)",
     "trazado": [
@@ -4166,10 +4207,12 @@
     "puntajeSustentable": 11,
     "destacado": "El río más tranquilo de la zona para aprender a remar.",
     "duracion": "2 horas",
-    "horario": "Sábados y Domingos - 10:30 AM",
+    "horario": "Sábados y Domingos - 10:30 AM, 01:30 PM y 04:30 PM",
     "dias": [6, 0],
     "horarios": [
-      "10:30"
+      "10:30",
+      "13:30",
+      "16:30"
     ],
     "comoLlegar": "Cholchol, ribera del río",
     "trazado": [
@@ -4250,10 +4293,12 @@
     "puntajeSustentable": 10,
     "destacado": "El circuito de MTB más cercano a Temuco para una mañana de pedaleo.",
     "duracion": "1.5 horas (mountain bike)",
-    "horario": "Sábados y Domingos - 09:30 AM",
+    "horario": "Sábados y Domingos - 09:30 AM, 12:00 PM y 02:30 PM",
     "dias": [6, 0],
     "horarios": [
-      "09:30"
+      "09:30",
+      "12:00",
+      "14:30"
     ],
     "comoLlegar": "Padre Las Casas, calle Francisco Pizarro",
     "trazado": [
@@ -4362,10 +4407,12 @@
     "puntajeSustentable": 10,
     "destacado": "Una ruta plana para sumar kilómetros en bicicleta.",
     "duracion": "1.5 horas (bicicleta)",
-    "horario": "Sábados y Domingos - 09:00 AM",
+    "horario": "Sábados y Domingos - 09:00 AM, 11:30 AM y 02:00 PM",
     "dias": [6, 0],
     "horarios": [
-      "09:00"
+      "09:00",
+      "11:30",
+      "14:00"
     ],
     "comoLlegar": "Temuco, salida poniente hacia Labranza",
     "trazado": [
@@ -4473,10 +4520,11 @@
     "puntajeSustentable": 11,
     "destacado": "Una cascada espectacular en la puerta sur del Parque Nacional Conguillío.",
     "duracion": "4 a 5 horas",
-    "horario": "Sábados y Domingos - 08:30 AM",
+    "horario": "Sábados y Domingos - 08:30 AM y 02:00 PM",
     "dias": [6, 0],
     "horarios": [
-      "08:30"
+      "08:30",
+      "14:00"
     ],
     "comoLlegar": "Melipeuco (a 90 km de Temuco)",
     "trazado": [
@@ -4559,10 +4607,12 @@
     "puntajeSustentable": 11,
     "destacado": "Ríos cristalinos y playas para bañarse en verano.",
     "duracion": "2 horas (con baño en el río)",
-    "horario": "Sábados y Domingos - 11:00 AM",
+    "horario": "Sábados y Domingos - 11:00 AM, 02:00 PM y 05:00 PM",
     "dias": [6, 0],
     "horarios": [
-      "11:00"
+      "11:00",
+      "14:00",
+      "17:00"
     ],
     "comoLlegar": "Melipeuco",
     "trazado": [
@@ -4626,7 +4676,7 @@
     "puntajeSustentable": 11,
     "destacado": "El río más importante de Villarrica, a pasos de la ciudad.",
     "duracion": "1.5 horas",
-    "horario": "Todos los días - 10:00 AM",
+    "horario": "Todos los días - 10:00 AM, 12:30 PM y 03:00 PM",
     "dias": [
       0,
       1,
@@ -4637,7 +4687,9 @@
       6
     ],
     "horarios": [
-      "10:00"
+      "10:00",
+      "12:30",
+      "15:00"
     ],
     "comoLlegar": "Villarrica, ribera del río Toltén",
     "trazado": [
@@ -4710,10 +4762,11 @@
     "puntajeSustentable": 10,
     "destacado": "El Calafquén de punta a punta, con playas para detenerse en el camino.",
     "duracion": "3 horas",
-    "horario": "Sábados y Domingos - 10:00 AM",
+    "horario": "Sábados y Domingos - 10:00 AM y 02:00 PM",
     "dias": [6, 0],
     "horarios": [
-      "10:00"
+      "10:00",
+      "14:00"
     ],
     "comoLlegar": "Playa de Pucura, ribera norte del lago Calafquén",
     "trazado": [
@@ -4931,7 +4984,7 @@
     "puntajeSustentable": 11,
     "destacado": "Las dos playas de Licán Ray en una caminata tranquila.",
     "duracion": "45 minutos",
-    "horario": "Todos los días - 10:00 AM",
+    "horario": "Todos los días - 10:00 AM, 12:30 PM y 03:00 PM",
     "dias": [
       0,
       1,
@@ -4942,7 +4995,9 @@
       6
     ],
     "horarios": [
-      "10:00"
+      "10:00",
+      "12:30",
+      "15:00"
     ],
     "comoLlegar": "Centro de Licán Ray, Villarrica",
     "trazado": [
@@ -5003,7 +5058,7 @@
     "puntajeSustentable": 12,
     "destacado": "Conocer la cultura mapuche desde su propio territorio.",
     "duracion": "1 hora (recorrido cultural)",
-    "horario": "Miércoles a Domingo - 11:00 AM",
+    "horario": "Miércoles a Domingo - 11:00 AM, 01:30 PM y 04:00 PM",
     "dias": [
       3,
       4,
@@ -5012,7 +5067,9 @@
       0
     ],
     "horarios": [
-      "11:00"
+      "11:00",
+      "13:30",
+      "16:00"
     ],
     "comoLlegar": "Licán Ray, Villarrica",
     "trazado": [
@@ -5068,10 +5125,11 @@
     "puntajeSustentable": 10,
     "destacado": "La vista más amplia del Calafquén, ganada a pedal.",
     "duracion": "2.5 horas (mountain bike)",
-    "horario": "Sábados y Domingos - 09:00 AM",
+    "horario": "Sábados y Domingos - 09:00 AM y 12:30 PM",
     "dias": [6, 0],
     "horarios": [
-      "09:00"
+      "09:00",
+      "12:30"
     ],
     "comoLlegar": "Licán Ray, Villarrica",
     "trazado": [
@@ -5155,10 +5213,11 @@
     "puntajeSustentable": 10,
     "destacado": "Lava, bosque y volcán en una de las rutas de MTB más completas de la zona.",
     "duracion": "3.5 horas (mountain bike)",
-    "horario": "Sábados y Domingos - 08:30 AM",
+    "horario": "Sábados y Domingos - 08:30 AM y 01:00 PM",
     "dias": [6, 0],
     "horarios": [
-      "08:30"
+      "08:30",
+      "13:00"
     ],
     "comoLlegar": "Pucará Alto, Villarrica",
     "trazado": [
@@ -5349,10 +5408,11 @@
     "puntajeSustentable": 10,
     "destacado": "La postal del volcán Villarrica acompañándote todo el camino.",
     "duracion": "3.5 horas (bicicleta)",
-    "horario": "Sábados y Domingos - 09:00 AM",
+    "horario": "Sábados y Domingos - 09:00 AM y 01:30 PM",
     "dias": [6, 0],
     "horarios": [
-      "09:00"
+      "09:00",
+      "13:30"
     ],
     "comoLlegar": "Villarrica, sector Segunda Faja",
     "trazado": [
@@ -5659,10 +5719,12 @@
     "puntajeSustentable": 11,
     "destacado": "Lagunas de altura que en invierno se congelan entre lengas y nieve.",
     "duracion": "2 horas",
-    "horario": "Sábados y Domingos - 09:00 AM",
+    "horario": "Sábados y Domingos - 09:00 AM, 12:00 PM y 03:00 PM",
     "dias": [6, 0],
     "horarios": [
-      "09:00"
+      "09:00",
+      "12:00",
+      "15:00"
     ],
     "comoLlegar": "Sector Huincacara, Pucura (ladera sur del volcán Villarrica)",
     "trazado": [
@@ -5757,10 +5819,11 @@
     "puntajeSustentable": 11,
     "destacado": "Araucarias, glaciar y lago en una misma caminata.",
     "duracion": "3 a 4 horas",
-    "horario": "Sábados y Domingos - 09:00 AM",
+    "horario": "Sábados y Domingos - 09:00 AM y 01:30 PM",
     "dias": [6, 0],
     "horarios": [
-      "09:00"
+      "09:00",
+      "13:30"
     ],
     "comoLlegar": "Sector Pucura, ladera sur del volcán Villarrica",
     "trazado": [
@@ -6094,10 +6157,11 @@
     "puntajeSustentable": 10,
     "destacado": "La mejor panorámica de Coñaripe y el Calafquén, para piernas entrenadas.",
     "duracion": "2.5 horas (subida exigente)",
-    "horario": "Sábados y Domingos - 09:30 AM",
+    "horario": "Sábados y Domingos - 09:30 AM y 01:00 PM",
     "dias": [6, 0],
     "horarios": [
-      "09:30"
+      "09:30",
+      "13:00"
     ],
     "comoLlegar": "Coñaripe (Región de Los Ríos), a 40 km de Villarrica",
     "trazado": [

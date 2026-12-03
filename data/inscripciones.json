@@ -101,5 +101,18 @@
     "nivelExperiencia": "Principiante",
     "aceptaCondiciones": true,
     "fechaRegistro": "2026-11-12T12:23:27.162Z"
+  },
+  {
+    "id": 9,
+    "rutaId": 1,
+    "nombreRuta": "Cerro Ñielol",
+    "fechaSalida": "2026-12-10",
+    "nombreCompleto": "Ariel Covarrubia",
+    "correo": "ariel.qa@ecoruta.cl",
+    "telefono": "+56 9 1234 5678",
+    "cantidadPersonas": 2,
+    "nivelExperiencia": "Intermedio",
+    "aceptaCondiciones": true,
+    "fechaRegistro": "2026-12-03T06:12:55.974Z"
   }
 ]
